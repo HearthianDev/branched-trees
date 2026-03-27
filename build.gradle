@@ -22,7 +22,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"hearthian-mod-template" {
+		"better-trees" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

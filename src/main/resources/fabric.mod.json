@@ -1,31 +1,31 @@
 {
 	"schemaVersion": 1,
-	"id": "hearthian-mod-template",
+	"id": "better-trees",
 	"version": "${version}",
-	"name": "Hearthian mod template",
-	"description": "Mod description",
+	"name": "Better trees",
+	"description": "Improve trees adding branches",
 	"authors": [
 		"HearthianDev"
 	],
 	"contact": {
 		"homepage": "https://github.com/HearthianDev",
-		"sources": "https://github.com/HearthianDev/heartian-mod-template"
+		"sources": "https://github.com/HearthianDev/better-trees"
 	},
 	"license": "GPL-3.0",
-	"icon": "assets/hearthian-mod-template/icon.png",
+	"icon": "assets/better-trees/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.hearthian.template.HearthianModTemplate"
+			"net.hearthian.betterTrees.BetterTrees"
 		],
 		"client": [
-			"net.hearthian.template.HearthianModTemplateClient"
+			"net.hearthian.betterTrees.BetterTreesClient"
 		]
 	},
 	"mixins": [
-		"hearthian-mod-template.mixins.json",
+      "better-trees.mixins.json",
 		{
-			"config": "hearthian-mod-template.client.mixins.json",
+			"config": "better-trees.client.mixins.json",
 			"environment": "client"
 		}
 	],

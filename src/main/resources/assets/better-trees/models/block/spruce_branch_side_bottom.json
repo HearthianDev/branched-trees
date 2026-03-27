@@ -1,0 +1,7 @@
+{
+  "parent": "better-trees:block/branch_side_bottom",
+  "textures": {
+    "end": "better-trees:block/spruce_branch_top",
+    "side": "minecraft:block/spruce_log"
+  }
+}

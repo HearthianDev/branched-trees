@@ -1,0 +1,6 @@
+{
+  "parent": "better-trees:block/branch",
+  "textures": {
+    "side": "minecraft:block/acacia_log"
+  }
+}

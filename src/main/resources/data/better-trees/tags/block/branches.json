@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "better-trees:acacia_branch",
+    "better-trees:birch_branch",
+    "better-trees:cherry_branch",
+    "better-trees:dark_oak_branch",
+    "better-trees:jungle_branch",
+    "better-trees:mangrove_branch",
+    "better-trees:oak_branch",
+    "better-trees:pale_oak_branch",
+    "better-trees:spruce_branch",
+    "better-trees:stripped_acacia_branch",
+    "better-trees:stripped_birch_branch",
+    "better-trees:stripped_cherry_branch",
+    "better-trees:stripped_dark_oak_branch",
+    "better-trees:stripped_jungle_branch",
+    "better-trees:stripped_mangrove_branch",
+    "better-trees:stripped_oak_branch",
+    "better-trees:stripped_pale_oak_branch",
+    "better-trees:stripped_spruce_branch"
+  ]
+}

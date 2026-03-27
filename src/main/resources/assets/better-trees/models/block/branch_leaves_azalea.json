@@ -1,0 +1,6 @@
+{
+  "parent": "better-trees:block/branch_leaves",
+  "textures": {
+    "leaf": "minecraft:block/azalea_leaves"
+  }
+}
