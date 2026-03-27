@@ -1,2 +1,2 @@
-# hearthian-mod-template
-Mod description
+# better-trees
+Adds branches to trees.
