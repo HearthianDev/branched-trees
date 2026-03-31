@@ -22,7 +22,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"better-trees" {
+		"branched-trees" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

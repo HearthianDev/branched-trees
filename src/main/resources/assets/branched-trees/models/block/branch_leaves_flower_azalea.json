@@ -1,0 +1,6 @@
+{
+  "parent": "branched-trees:block/branch_leaves",
+  "textures": {
+    "leaf": "minecraft:block/flowering_azalea_leaves"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "branched-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/stripped_oak_log",
+    "end": "branched-trees:block/stripped_oak_branch_top"
+  }
+}

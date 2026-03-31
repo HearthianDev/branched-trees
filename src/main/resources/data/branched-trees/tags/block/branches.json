@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "branched-trees:acacia_branch",
+    "branched-trees:birch_branch",
+    "branched-trees:cherry_branch",
+    "branched-trees:dark_oak_branch",
+    "branched-trees:jungle_branch",
+    "branched-trees:mangrove_branch",
+    "branched-trees:oak_branch",
+    "branched-trees:pale_oak_branch",
+    "branched-trees:spruce_branch",
+    "branched-trees:crimson_branch",
+    "branched-trees:warped_branch",
+    "branched-trees:stripped_acacia_branch",
+    "branched-trees:stripped_birch_branch",
+    "branched-trees:stripped_cherry_branch",
+    "branched-trees:stripped_dark_oak_branch",
+    "branched-trees:stripped_jungle_branch",
+    "branched-trees:stripped_mangrove_branch",
+    "branched-trees:stripped_oak_branch",
+    "branched-trees:stripped_pale_oak_branch",
+    "branched-trees:stripped_spruce_branch",
+    "branched-trees:stripped_crimson_branch",
+    "branched-trees:stripped_warped_branch"
+  ]
+}

@@ -1,31 +1,31 @@
 {
 	"schemaVersion": 1,
-	"id": "better-trees",
+	"id": "branched-trees",
 	"version": "${version}",
-	"name": "Better trees",
+	"name": "Branched trees",
 	"description": "Improve trees adding branches",
 	"authors": [
 		"HearthianDev"
 	],
 	"contact": {
 		"homepage": "https://github.com/HearthianDev",
-		"sources": "https://github.com/HearthianDev/better-trees"
+		"sources": "https://github.com/HearthianDev/branched-trees"
 	},
 	"license": "GPL-3.0",
-	"icon": "assets/better-trees/icon.png",
+	"icon": "assets/branched-trees/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"net.hearthian.betterTrees.BetterTrees"
+			"net.hearthian.branchedTrees.BranchedTrees"
 		],
 		"client": [
-			"net.hearthian.betterTrees.BetterTreesClient"
+			"net.hearthian.branchedTrees.BranchedTreesClient"
 		]
 	},
 	"mixins": [
-      "better-trees.mixins.json",
+      "branched-trees.mixins.json",
 		{
-			"config": "better-trees.client.mixins.json",
+			"config": "branched-trees.client.mixins.json",
 			"environment": "client"
 		}
 	],
