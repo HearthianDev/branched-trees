@@ -93,6 +93,22 @@ public class initializer {
             LeafType.JUNGLE,
             BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_jungle_branch")))
     );
+    public static final Block CRIMSON_BRANCH = new BranchBlock(
+            LeafType.NONE,
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "crimson_branch")))
+    );
+    public static final Block STRIPPED_CRIMSON_BRANCH = new BranchBlock(
+            LeafType.NONE,
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_crimson_branch")))
+    );
+    public static final Block WARPED_BRANCH = new BranchBlock(
+            LeafType.NONE,
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "warped_branch")))
+    );
+    public static final Block STRIPPED_WARPED_BRANCH = new BranchBlock(
+            LeafType.NONE,
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_warped_branch")))
+    );
 
     private static void registerBlockItem(String path, Block block) {
         ResourceKey<@NotNull Item> itemKey = ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID, path));
@@ -121,6 +137,10 @@ public class initializer {
         registerBlockItem("stripped_mangrove_branch", STRIPPED_MANGROVE_BRANCH);
         registerBlockItem("jungle_branch", JUNGLE_BRANCH);
         registerBlockItem("stripped_jungle_branch", STRIPPED_JUNGLE_BRANCH);
+        registerBlockItem("crimson_branch", CRIMSON_BRANCH);
+        registerBlockItem("stripped_crimson_branch", STRIPPED_CRIMSON_BRANCH);
+        registerBlockItem("warped_branch", WARPED_BRANCH);
+        registerBlockItem("stripped_warped_branch", STRIPPED_WARPED_BRANCH);
     }
 
     public static void initCreativePlacement() {
@@ -134,6 +154,8 @@ public class initializer {
             content.insertAfter(Items.SPRUCE_LOG, SPRUCE_BRANCH);
             content.insertAfter(Items.MANGROVE_LOG, MANGROVE_BRANCH);
             content.insertAfter(Items.JUNGLE_LOG, JUNGLE_BRANCH);
+            content.insertAfter(Items.CRIMSON_STEM, CRIMSON_BRANCH);
+            content.insertAfter(Items.WARPED_STEM, WARPED_BRANCH);
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(content -> {
             content.insertAfter(Items.STRIPPED_OAK_LOG, OAK_BRANCH);
@@ -154,6 +176,10 @@ public class initializer {
             content.insertAfter(MANGROVE_BRANCH, STRIPPED_MANGROVE_BRANCH);
             content.insertAfter(Items.STRIPPED_JUNGLE_LOG, JUNGLE_BRANCH);
             content.insertAfter(JUNGLE_BRANCH, STRIPPED_JUNGLE_BRANCH);
+            content.insertAfter(Items.CRIMSON_STEM, CRIMSON_BRANCH);
+            content.insertAfter(CRIMSON_BRANCH, STRIPPED_CRIMSON_BRANCH);
+            content.insertAfter(Items.WARPED_STEM, WARPED_BRANCH);
+            content.insertAfter(WARPED_BRANCH, STRIPPED_WARPED_BRANCH);
         });
     }
 }

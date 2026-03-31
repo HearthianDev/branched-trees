@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "natural",
+    "key": {
+        "W": "minecraft:warped_stem"
+    },
+    "pattern": [
+        " W ",
+        " W "
+    ],
+    "result": {
+        "count": 4,
+        "id": "better-trees:warped_branch"
+    }
+}

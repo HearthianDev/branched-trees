@@ -1,3 +1,7 @@
 {
-  "parent": "better-trees:block/cherry_branch"
+  "parent": "better-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/cherry_log",
+    "end": "better-trees:block/cherry_branch_top"
+  }
 }

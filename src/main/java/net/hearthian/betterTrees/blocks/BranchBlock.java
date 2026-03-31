@@ -161,7 +161,9 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
                                                             ? LeafType.DARK_OAK
                                                             : itemStack.is(Blocks.SPRUCE_LEAVES.asItem())
                                                                 ? LeafType.SPRUCE
-                                                                : LeafType.ACACIA
+                                                                : itemStack.is(Blocks.ACACIA_LEAVES.asItem())
+                                                                    ? LeafType.ACACIA
+                                                                    : LeafType.NONE
                 ));
                 level.playSound(null, pos, SoundEvents.GRASS_BREAK, SoundSource.BLOCKS, 1.0f, 1.0f);
                 itemStack.consume(1, player);

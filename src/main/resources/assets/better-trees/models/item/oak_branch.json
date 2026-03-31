@@ -1,3 +1,7 @@
 {
-  "parent": "better-trees:block/oak_branch"
+  "parent": "better-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/oak_log",
+    "end": "better-trees:block/oak_branch_top"
+  }
 }

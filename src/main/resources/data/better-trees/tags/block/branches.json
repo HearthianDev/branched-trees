@@ -10,6 +10,8 @@
     "better-trees:oak_branch",
     "better-trees:pale_oak_branch",
     "better-trees:spruce_branch",
+    "better-trees:crimson_branch",
+    "better-trees:warped_branch",
     "better-trees:stripped_acacia_branch",
     "better-trees:stripped_birch_branch",
     "better-trees:stripped_cherry_branch",
@@ -18,6 +20,8 @@
     "better-trees:stripped_mangrove_branch",
     "better-trees:stripped_oak_branch",
     "better-trees:stripped_pale_oak_branch",
-    "better-trees:stripped_spruce_branch"
+    "better-trees:stripped_spruce_branch",
+    "better-trees:stripped_crimson_branch",
+    "better-trees:stripped_warped_branch"
   ]
 }

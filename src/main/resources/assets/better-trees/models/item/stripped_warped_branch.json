@@ -1,0 +1,7 @@
+{
+  "parent": "better-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/stripped_warped_stem",
+    "end": "better-trees:block/stripped_warped_branch_top"
+  }
+}

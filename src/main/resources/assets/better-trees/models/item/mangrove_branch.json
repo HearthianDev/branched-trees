@@ -1,3 +1,7 @@
 {
-  "parent": "better-trees:block/mangrove_branch"
+  "parent": "better-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/mangrove_log",
+    "end": "better-trees:block/mangrove_branch_top"
+  }
 }

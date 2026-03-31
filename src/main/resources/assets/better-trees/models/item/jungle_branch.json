@@ -1,3 +1,7 @@
 {
-  "parent": "better-trees:block/jungle_branch"
+  "parent": "better-trees:item/branch",
+  "textures": {
+    "side": "minecraft:block/jungle_log",
+    "end": "better-trees:block/jungle_branch_top"
+  }
 }

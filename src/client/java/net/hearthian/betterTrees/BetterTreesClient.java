@@ -64,6 +64,10 @@ public class BetterTreesClient implements ClientModInitializer {
 		BlockColorRegistry.register(tintSources, STRIPPED_MANGROVE_BRANCH);
 		BlockColorRegistry.register(tintSources, JUNGLE_BRANCH);
 		BlockColorRegistry.register(tintSources, STRIPPED_JUNGLE_BRANCH);
+		BlockColorRegistry.register(tintSources, CRIMSON_BRANCH);
+		BlockColorRegistry.register(tintSources, STRIPPED_CRIMSON_BRANCH);
+		BlockColorRegistry.register(tintSources, WARPED_BRANCH);
+		BlockColorRegistry.register(tintSources, STRIPPED_WARPED_BRANCH);
 
 		ClientEvents.registerClientBreakAfter();
 	}
