@@ -1,8 +1,8 @@
 
 {
-  "parent": "better-trees:block/branch_side_top",
+  "parent": "branched-trees:block/branch_side_top",
   "textures": {
-    "end": "better-trees:block/stripped_birch_branch_top",
+    "end": "branched-trees:block/stripped_birch_branch_top",
     "side": "minecraft:block/stripped_birch_log"
   }
 }

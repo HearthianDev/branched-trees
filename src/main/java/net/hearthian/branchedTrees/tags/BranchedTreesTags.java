@@ -5,6 +5,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.block.Block;
 
-public class BetterTreesTags {
+public class BranchedTreesTags {
     public static final TagKey<Block> BRANCHES = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath("branched-trees", "branches"));
 }

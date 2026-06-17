@@ -3,7 +3,7 @@ package net.hearthian.branchedTrees.blocks;
 import com.google.common.collect.ImmutableMap;
 import com.google.common.collect.Maps;
 import net.hearthian.branchedTrees.blocks.enums.LeafType;
-import net.hearthian.branchedTrees.tags.BetterTreesTags;
+import net.hearthian.branchedTrees.tags.BranchedTreesTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.sounds.SoundEvents;
@@ -227,7 +227,7 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
 
     public boolean connectsTo(final BlockState state, final Direction direction) {
         Block block = state.getBlock();
-        boolean isBranch = state.is(BetterTreesTags.BRANCHES);
+        boolean isBranch = state.is(BranchedTreesTags.BRANCHES);
         boolean isOriented = block instanceof BranchBlock && state.getValue(PROPERTY_BY_DIRECTION.get(direction.getOpposite()));
         return !isExceptionForConnection(state) && isOriented && isBranch;
     }

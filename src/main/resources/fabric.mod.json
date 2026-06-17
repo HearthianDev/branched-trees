@@ -3,7 +3,7 @@
 	"id": "branched-trees",
 	"version": "${version}",
 	"name": "Branched trees",
-	"description": "Improve trees adding branches",
+	"description": "Adds branches to vanilla trees",
 	"authors": [
 		"HearthianDev"
 	],
@@ -22,13 +22,6 @@
 			"net.hearthian.branchedTrees.BranchedTreesClient"
 		]
 	},
-	"mixins": [
-      "branched-trees.mixins.json",
-		{
-			"config": "branched-trees.client.mixins.json",
-			"environment": "client"
-		}
-	],
 	"depends": {
 		"fabricloader": ">=0.16.10",
 		"minecraft": "~26.1",

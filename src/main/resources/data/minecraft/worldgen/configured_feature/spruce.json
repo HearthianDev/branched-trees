@@ -70,7 +70,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -85,7 +85,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -127,7 +127,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -142,7 +142,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -184,7 +184,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -199,7 +199,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",
@@ -241,7 +241,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -256,7 +256,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:spruce_branch",
+                  "Name": "branched-trees:spruce_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",

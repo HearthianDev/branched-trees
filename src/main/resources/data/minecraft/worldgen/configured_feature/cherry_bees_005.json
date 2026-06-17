@@ -67,7 +67,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -82,7 +82,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -124,7 +124,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -139,7 +139,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -181,7 +181,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -196,7 +196,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",
@@ -238,7 +238,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -253,7 +253,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:cherry_branch",
+                  "Name": "branched-trees:cherry_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",

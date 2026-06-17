@@ -99,7 +99,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -114,7 +114,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -156,7 +156,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "true",
@@ -171,7 +171,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "x",
                     "up": "false",
@@ -213,7 +213,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -228,7 +228,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",
@@ -270,7 +270,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "true",
@@ -285,7 +285,7 @@
               {
                 "weight": 1,
                 "data": {
-                  "Name": "better-trees:mangrove_branch",
+                  "Name": "branched-trees:mangrove_branch",
                   "Properties": {
                     "axis": "z",
                     "up": "false",

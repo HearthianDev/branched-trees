@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "better-trees:item/crimson_branch"
+    "model": "branched-trees:item/crimson_branch"
   }
 }

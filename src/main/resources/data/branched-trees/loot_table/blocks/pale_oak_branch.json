@@ -9,13 +9,13 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "false"
               }
             }
           ],
-          "name": "better-trees:pale_oak_branch"
+          "name": "branched-trees:pale_oak_branch"
         },
         {
           "type": "minecraft:loot_table",
@@ -23,7 +23,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "oak"
@@ -37,7 +37,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "birch"
@@ -51,7 +51,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "spruce"
@@ -65,7 +65,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "acacia"
@@ -79,7 +79,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "jungle"
@@ -93,7 +93,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "dark_oak"
@@ -107,7 +107,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "pale_oak"
@@ -121,7 +121,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "azalea"
@@ -135,7 +135,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "flower_azalea"
@@ -149,7 +149,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "cherry"
@@ -163,7 +163,7 @@
           "conditions": [
             {
               "condition": "minecraft:block_state_property",
-              "block": "better-trees:pale_oak_branch",
+              "block": "branched-trees:pale_oak_branch",
               "properties": {
                 "leafed": "true",
                 "leaf_type": "mangrove"
@@ -175,5 +175,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "better-trees:blocks/pale_oak_branch"
+  "random_sequence": "branched-trees:blocks/pale_oak_branch"
 }

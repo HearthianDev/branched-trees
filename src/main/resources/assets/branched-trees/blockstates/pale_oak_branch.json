@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch",
+        "model": "branched-trees:block/pale_oak_branch",
         "x": 90,
         "y": 90
       },
@@ -12,7 +12,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch"
+        "model": "branched-trees:block/pale_oak_branch"
       },
       "when": {
         "axis": "y"
@@ -20,7 +20,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch",
+        "model": "branched-trees:block/pale_oak_branch",
         "x": 90
       },
       "when": {
@@ -29,7 +29,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_top",
+        "model": "branched-trees:block/pale_oak_branch_side_top",
         "x": -90
       },
       "when": {
@@ -38,7 +38,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_bottom",
+        "model": "branched-trees:block/pale_oak_branch_side_bottom",
         "x": 90
       },
       "when": {
@@ -47,7 +47,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_top",
+        "model": "branched-trees:block/pale_oak_branch_side_top",
         "z": -90
       },
       "when": {
@@ -56,7 +56,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_bottom",
+        "model": "branched-trees:block/pale_oak_branch_side_bottom",
         "z": 90
       },
       "when": {
@@ -65,7 +65,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_top",
+        "model": "branched-trees:block/pale_oak_branch_side_top",
         "x": 180
       },
       "when": {
@@ -74,7 +74,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/pale_oak_branch_side_bottom"
+        "model": "branched-trees:block/pale_oak_branch_side_bottom"
       },
       "when": {
         "down": true
@@ -82,7 +82,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_oak"
+        "model": "branched-trees:block/branch_leaves_oak"
       },
       "when": {
         "leafed": true,
@@ -91,7 +91,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_azalea"
+        "model": "branched-trees:block/branch_leaves_azalea"
       },
       "when": {
         "leafed": true,
@@ -100,7 +100,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_birch"
+        "model": "branched-trees:block/branch_leaves_birch"
       },
       "when": {
         "leafed": true,
@@ -109,7 +109,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_spruce"
+        "model": "branched-trees:block/branch_leaves_spruce"
       },
       "when": {
         "leafed": true,
@@ -118,7 +118,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_dark_oak"
+        "model": "branched-trees:block/branch_leaves_dark_oak"
       },
       "when": {
         "leafed": true,
@@ -127,7 +127,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_pale_oak"
+        "model": "branched-trees:block/branch_leaves_pale_oak"
       },
       "when": {
         "leafed": true,
@@ -136,7 +136,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_mangrove"
+        "model": "branched-trees:block/branch_leaves_mangrove"
       },
       "when": {
         "leafed": true,
@@ -145,7 +145,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_flower_azalea"
+        "model": "branched-trees:block/branch_leaves_flower_azalea"
       },
       "when": {
         "leafed": true,
@@ -154,7 +154,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_acacia"
+        "model": "branched-trees:block/branch_leaves_acacia"
       },
       "when": {
         "leafed": true,
@@ -163,7 +163,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_cherry"
+        "model": "branched-trees:block/branch_leaves_cherry"
       },
       "when": {
         "leafed": true,
@@ -172,7 +172,7 @@
     },
     {
       "apply": {
-        "model": "better-trees:block/branch_leaves_jungle"
+        "model": "branched-trees:block/branch_leaves_jungle"
       },
       "when": {
         "leafed": true,

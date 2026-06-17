@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "better-trees:item/birch_branch"
+    "model": "branched-trees:item/birch_branch"
   }
 }

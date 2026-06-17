@@ -1,5 +1,5 @@
 {
-  "parent": "better-trees:block/branch",
+  "parent": "branched-trees:block/branch",
   "textures": {
     "side": "minecraft:block/stripped_warped_stem"
   }

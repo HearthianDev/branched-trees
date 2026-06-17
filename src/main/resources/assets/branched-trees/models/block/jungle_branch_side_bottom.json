@@ -1,7 +1,7 @@
 {
-  "parent": "better-trees:block/branch_side_bottom",
+  "parent": "branched-trees:block/branch_side_bottom",
   "textures": {
-    "end": "better-trees:block/jungle_branch_top",
+    "end": "branched-trees:block/jungle_branch_top",
     "side": "minecraft:block/jungle_log"
   }
 }
