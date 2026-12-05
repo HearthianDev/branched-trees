@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "W": "branched-trees:birch_branch"
+    },
+    "pattern": [
+        "W"
+    ],
+    "result": {
+        "count": 1,
+        "id": "minecraft:birch_planks"
+    }
+}

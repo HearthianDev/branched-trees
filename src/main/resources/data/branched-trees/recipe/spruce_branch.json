@@ -1,6 +1,6 @@
 {
     "type": "minecraft:crafting_shaped",
-    "category": "natural",
+    "category": "building",
     "key": {
         "W": "minecraft:spruce_log"
     },
