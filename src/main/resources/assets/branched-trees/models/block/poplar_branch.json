@@ -1,0 +1,6 @@
+{
+  "parent": "branched-trees:block/branch",
+  "textures": {
+    "side": "minecraft:block/poplar_log"
+  }
+}

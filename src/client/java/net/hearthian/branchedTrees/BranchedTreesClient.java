@@ -68,6 +68,8 @@ public class BranchedTreesClient implements ClientModInitializer {
 		BlockColorRegistry.register(tintSources, STRIPPED_CRIMSON_BRANCH);
 		BlockColorRegistry.register(tintSources, WARPED_BRANCH);
 		BlockColorRegistry.register(tintSources, STRIPPED_WARPED_BRANCH);
+		BlockColorRegistry.register(tintSources, POPLAR_BRANCH);
+		BlockColorRegistry.register(tintSources, STRIPPED_POPLAR_BRANCH);
 
 		ClientEvents.registerClientBreakAfter();
 	}

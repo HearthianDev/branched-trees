@@ -141,29 +141,35 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
                     return InteractionResult.SUCCESS;
                 }
                 level.setBlockAndUpdate(pos, state.setValue(LEAFED, true)
-                        .setValue(LEAF_TYPE, itemStack.is(Blocks.OAK_LEAVES.asItem())
-                            ? LeafType.OAK
-                            : itemStack.is(Blocks.AZALEA_LEAVES.asItem())
-                                ? LeafType.AZALEA
-                                : itemStack.is(Blocks.FLOWERING_AZALEA_LEAVES.asItem())
-                                    ? LeafType.FLOWER_AZALEA
-                                    : itemStack.is(Blocks.BIRCH_LEAVES.asItem())
-                                        ? LeafType.BIRCH
-                                        : itemStack.is(Blocks.JUNGLE_LEAVES.asItem())
-                                            ? LeafType.JUNGLE
-                                            : itemStack.is(Blocks.MANGROVE_LEAVES.asItem())
-                                                ? LeafType.MANGROVE
-                                                : itemStack.is(Blocks.CHERRY_LEAVES.asItem())
-                                                    ? LeafType.CHERRY
-                                                    : itemStack.is(Blocks.PALE_OAK_LEAVES.asItem())
-                                                        ? LeafType.PALE_OAK
-                                                        : itemStack.is(Blocks.DARK_OAK_LEAVES.asItem())
-                                                            ? LeafType.DARK_OAK
-                                                            : itemStack.is(Blocks.SPRUCE_LEAVES.asItem())
-                                                                ? LeafType.SPRUCE
-                                                                : itemStack.is(Blocks.ACACIA_LEAVES.asItem())
-                                                                    ? LeafType.ACACIA
-                                                                    : LeafType.NONE
+                    .setValue(LEAF_TYPE, itemStack.is(Blocks.OAK_LEAVES.asItem())
+                        ? LeafType.OAK
+                        : itemStack.is(Blocks.AZALEA_LEAVES.asItem())
+                            ? LeafType.AZALEA
+                            : itemStack.is(Blocks.FLOWERING_AZALEA_LEAVES.asItem())
+                                ? LeafType.FLOWER_AZALEA
+                                : itemStack.is(Blocks.BIRCH_LEAVES.asItem())
+                                    ? LeafType.BIRCH
+                                    : itemStack.is(Blocks.JUNGLE_LEAVES.asItem())
+                                        ? LeafType.JUNGLE
+                                        : itemStack.is(Blocks.MANGROVE_LEAVES.asItem())
+                                            ? LeafType.MANGROVE
+                                            : itemStack.is(Blocks.CHERRY_LEAVES.asItem())
+                                                ? LeafType.CHERRY
+                                                : itemStack.is(Blocks.PALE_OAK_LEAVES.asItem())
+                                                    ? LeafType.PALE_OAK
+                                                    : itemStack.is(Blocks.DARK_OAK_LEAVES.asItem())
+                                                        ? LeafType.DARK_OAK
+                                                        : itemStack.is(Blocks.SPRUCE_LEAVES.asItem())
+                                                            ? LeafType.SPRUCE
+                                                            : itemStack.is(Blocks.ACACIA_LEAVES.asItem())
+                                                                ? LeafType.ACACIA
+                                                                : itemStack.is(Blocks.YELLOW_POPLAR_LEAVES.asItem())
+                                                                    ? LeafType.YELLOW_POPLAR
+                                                                    : itemStack.is(Blocks.ORANGE_POPLAR_LEAVES.asItem())
+                                                                        ? LeafType.ORANGE_POPLAR
+                                                                        : itemStack.is(Blocks.RED_POPLAR_LEAVES.asItem())
+                                                                            ? LeafType.RED_POPLAR
+                                                                            : LeafType.NONE
                 ));
                 level.playSound(null, pos, SoundEvents.GRASS_BREAK, SoundSource.BLOCKS, 1.0f, 1.0f);
                 itemStack.consume(1, player);

@@ -12,6 +12,7 @@
     "branched-trees:spruce_branch",
     "branched-trees:crimson_branch",
     "branched-trees:warped_branch",
+    "branched-trees:poplar_branch",
     "branched-trees:stripped_acacia_branch",
     "branched-trees:stripped_birch_branch",
     "branched-trees:stripped_cherry_branch",
@@ -22,6 +23,7 @@
     "branched-trees:stripped_pale_oak_branch",
     "branched-trees:stripped_spruce_branch",
     "branched-trees:stripped_crimson_branch",
-    "branched-trees:stripped_warped_branch"
+    "branched-trees:stripped_warped_branch",
+    "branched-trees:stripped_poplar_branch"
   ]
 }

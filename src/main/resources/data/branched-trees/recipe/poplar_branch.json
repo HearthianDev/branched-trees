@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "category": "building",
+    "key": {
+        "W": "minecraft:poplar_log"
+    },
+    "pattern": [
+        " W ",
+        " W "
+    ],
+    "result": {
+        "count": 4,
+        "id": "branched-trees:poplar_branch"
+    }
+}

@@ -15,6 +15,9 @@ public enum LeafType implements StringRepresentable {
     CHERRY("cherry"),
     DARK_OAK("dark_oak"),
     PALE_OAK("pale_oak"),
+    YELLOW_POPLAR("yellow_poplar"),
+    ORANGE_POPLAR("orange_poplar"),
+    RED_POPLAR("red_poplar"),
     NONE("none");
 
     private final String name;

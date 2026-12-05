@@ -1,0 +1,7 @@
+{
+  "parent": "branched-trees:block/branch_side_top",
+  "textures": {
+    "end": "branched-trees:block/stripped_poplar_branch_top",
+    "side": "minecraft:block/stripped_poplar_log"
+  }
+}

@@ -178,6 +178,33 @@
         "leafed": true,
         "leaf_type": "oak"
       }
+    },
+    {
+      "apply": {
+        "model": "branched-trees:block/branch_leaves_yellow_poplar"
+      },
+      "when": {
+        "leafed": true,
+        "leaf_type": "yellow_poplar"
+      }
+    },
+    {
+      "apply": {
+        "model": "branched-trees:block/branch_leaves_orange_poplar"
+      },
+      "when": {
+        "leafed": true,
+        "leaf_type": "orange_poplar"
+      }
+    },
+    {
+      "apply": {
+        "model": "branched-trees:block/branch_leaves_red_poplar"
+      },
+      "when": {
+        "leafed": true,
+        "leaf_type": "red_poplar"
+      }
     }
   ]
 }
