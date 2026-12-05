@@ -107,7 +107,7 @@ public class initializer {
     );
     public static final Block STRIPPED_WARPED_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_warped_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_warped_branch")))
     );
     public static final Block POPLAR_BRANCH = new BranchBlock(
             LeafType.NONE,

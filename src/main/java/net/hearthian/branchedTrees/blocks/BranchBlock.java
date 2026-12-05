@@ -193,7 +193,7 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
                         .setValue(DOWN, state.getValue(DOWN))
                         .setValue(WATERLOGGED, state.getValue(WATERLOGGED))
                 );
-                level.playSound(null, pos, SoundEvents.AXE_STRIP, SoundSource.BLOCKS, 1.0f, 1.0f);
+                level.playSound(null, pos, SoundEvents.AXE_STRIP.value(), SoundSource.BLOCKS, 1.0f, 1.0f);
 
                 return InteractionResult.CONSUME;
             }
