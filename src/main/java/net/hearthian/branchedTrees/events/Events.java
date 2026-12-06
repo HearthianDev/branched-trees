@@ -16,7 +16,7 @@ public class Events {
             if (!player.isSpectator() && level instanceof ServerLevel serverWorld && state.is(BranchedTreesTags.BRANCHES)) {
                 if (state.getBlock() instanceof BranchBlock && state.getValue(BranchBlock.LEAFED)) {
                     serverWorld.setBlockAndUpdate(blockHit, state.setValue(BranchBlock.LEAFED, false));
-                    level.playSound(null, blockHit, SoundEvents.GRASS_BREAK, SoundSource.BLOCKS, 1.0f, 1.0f); // level.getRandom().nextFloat() * 0.2f + 0.8f
+                    level.playSound(null, blockHit, SoundEvents.GRASS.breakSound().get(), SoundSource.BLOCKS, 1.0f, 1.0f); // level.getRandom().nextFloat() * 0.2f + 0.8f
                 }
             }
         });
@@ -28,7 +28,7 @@ public class Events {
 
             if (!player.isSpectator() && state.is(BranchedTreesTags.BRANCHES)) {
                 if (state.getBlock() instanceof BranchBlock && state.getValue(BranchBlock.LEAFED)) {
-                    level.playSound(null, blockHit, SoundEvents.GRASS_HIT, SoundSource.BLOCKS, 1.0f, 1.0f);
+                    level.playSound(null, blockHit, SoundEvents.GRASS.hitSound().get(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 }
             }
 

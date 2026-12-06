@@ -12,7 +12,7 @@ public class ClientEvents {
             if (state.is(BranchedTreesTags.BRANCHES)) {
                 if (state.getBlock() instanceof BranchBlock && state.getValue(BranchBlock.LEAFED)) {
                     level.setBlockAndUpdate(blockHit, state.setValue(BranchBlock.LEAFED, false));
-                    level.playSound(null, blockHit, SoundEvents.GRASS_BREAK, SoundSource.BLOCKS, 1.0f, 1.0f);
+                    level.playSound(null, blockHit, SoundEvents.GRASS.breakSound().get(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 }
             }
         });

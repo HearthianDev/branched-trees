@@ -13,7 +13,7 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import org.jetbrains.annotations.NotNull;
@@ -23,99 +23,99 @@ import static net.hearthian.branchedTrees.BranchedTrees.MOD_ID;
 public class initializer {
     public static final Block OAK_BRANCH = new BranchBlock(
             LeafType.OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "oak_branch")))
     );
     public static final Block STRIPPED_OAK_BRANCH = new BranchBlock(
             LeafType.OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_oak_branch")))
     );
     public static final Block BIRCH_BRANCH = new BranchBlock(
             LeafType.BIRCH,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "birch_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "birch_branch")))
     );
     public static final Block STRIPPED_BIRCH_BRANCH = new BranchBlock(
             LeafType.BIRCH,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_birch_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_birch_branch")))
     );
     public static final Block ACACIA_BRANCH = new BranchBlock(
             LeafType.ACACIA,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "acacia_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "acacia_branch")))
     );
     public static final Block STRIPPED_ACACIA_BRANCH = new BranchBlock(
             LeafType.ACACIA,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_acacia_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_acacia_branch")))
     );
     public static final Block CHERRY_BRANCH = new BranchBlock(
             LeafType.CHERRY,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "cherry_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "cherry_branch")))
     );
     public static final Block STRIPPED_CHERRY_BRANCH = new BranchBlock(
             LeafType.CHERRY,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_cherry_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_cherry_branch")))
     );
     public static final Block DARK_OAK_BRANCH = new BranchBlock(
             LeafType.DARK_OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "dark_oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "dark_oak_branch")))
     );
     public static final Block STRIPPED_DARK_OAK_BRANCH = new BranchBlock(
             LeafType.DARK_OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_dark_oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_dark_oak_branch")))
     );
     public static final Block PALE_OAK_BRANCH = new BranchBlock(
             LeafType.PALE_OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "pale_oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "pale_oak_branch")))
     );
     public static final Block STRIPPED_PALE_OAK_BRANCH = new BranchBlock(
             LeafType.PALE_OAK,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_pale_oak_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_pale_oak_branch")))
     );
     public static final Block SPRUCE_BRANCH = new BranchBlock(
             LeafType.SPRUCE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "spruce_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "spruce_branch")))
     );
     public static final Block STRIPPED_SPRUCE_BRANCH = new BranchBlock(
             LeafType.SPRUCE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_spruce_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_spruce_branch")))
     );
     public static final Block MANGROVE_BRANCH = new BranchBlock(
             LeafType.MANGROVE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "mangrove_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "mangrove_branch")))
     );
     public static final Block STRIPPED_MANGROVE_BRANCH = new BranchBlock(
             LeafType.MANGROVE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_mangrove_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_mangrove_branch")))
     );
     public static final Block JUNGLE_BRANCH = new BranchBlock(
             LeafType.JUNGLE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "jungle_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "jungle_branch")))
     );
     public static final Block STRIPPED_JUNGLE_BRANCH = new BranchBlock(
             LeafType.JUNGLE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_jungle_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.WOOD).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_jungle_branch")))
     );
     public static final Block CRIMSON_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "crimson_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "crimson_branch")))
     );
     public static final Block STRIPPED_CRIMSON_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_crimson_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_crimson_branch")))
     );
     public static final Block WARPED_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "warped_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().ignitedByLava().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "warped_branch")))
     );
     public static final Block STRIPPED_WARPED_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_warped_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_warped_branch")))
     );
     public static final Block POPLAR_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "poplar_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "poplar_branch")))
     );
     public static final Block STRIPPED_POPLAR_BRANCH = new BranchBlock(
             LeafType.NONE,
-            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(SoundType.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_poplar_branch")))
+            BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).strength(2.0F).sound(BlockSoundSets.STEM).noOcclusion().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(MOD_ID, "stripped_poplar_branch")))
     );
 
     private static void registerBlockItem(String path, Block block) {

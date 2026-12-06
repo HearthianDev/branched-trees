@@ -101,7 +101,7 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
     }
 
     protected @NonNull FluidState getFluidState(final BlockState state) {
-        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+        return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
     }
 
     protected void spawnFallingLeavesParticle(final Level level, final @NonNull BlockPos pos, final @NonNull RandomSource random) {
@@ -171,7 +171,7 @@ public class BranchBlock extends TintedParticleLeavesBlock implements SimpleWate
                                                                             ? LeafType.RED_POPLAR
                                                                             : LeafType.NONE
                 ));
-                level.playSound(null, pos, SoundEvents.GRASS_BREAK, SoundSource.BLOCKS, 1.0f, 1.0f);
+                level.playSound(null, pos, SoundEvents.GRASS.breakSound().get(), SoundSource.BLOCKS, 1.0f, 1.0f);
                 itemStack.consume(1, player);
 
                 return InteractionResult.CONSUME;
